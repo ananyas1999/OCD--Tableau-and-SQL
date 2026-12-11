@@ -11,18 +11,26 @@ Using SQL + Tableau to Decode Behavioral, Clinical, and Comorbidity Insights
 - Patient segmentation & behavioral insights
 
 
+## Repository Contents
+
+- `dataset.csv` - source dataset used for the analysis
+- `ocd_severity.csv` - derived severity data
+- `scripts.sql` - SQL queries for the five problems below
+- `SQL_outputs.docx` - saved SQL query outputs
+- `OCD_Tableau.twbx` - Tableau workbook with the dashboards
+
 ## Table of Contents
 
 1. [OCD Severity Analysis](#problem-1---ocd-severity-analysis)
-2. [Comorbidity vs Compulsion](#problem-2--ocd-comorbidities-by-compulsion-patterns)
-3. [Obsession Loops](#problem-3--obsession-loops-do-certain-obsessions-always-lead-to-certain-compulsions)
-4. [Time vs Trauma](#problem-4--time-vs-trauma-does-duration-always-equal-severity)
-5. [Silent Sufferers](#problem-5--who-are-the-silent-sufferers)
+2. [Comorbidity vs Compulsion](#problem-2---ocd-comorbidities-by-compulsion-patterns)
+3. [Obsession Loops](#problem-3---obsession-loops-do-certain-obsessions-always-lead-to-certain-compulsions)
+4. [Time vs Trauma](#problem-4---time-vs-trauma-does-duration-always-equal-severity)
+5. [Silent Sufferers](#problem-5---who-are-the-silent-sufferers)
 
 
 
 
-**Problem 1 - OCD Severity Analysis**
+## Problem 1 - OCD Severity Analysis
 
 Can Lifestyle and Family History Predict OCD Severity?
 
@@ -53,7 +61,7 @@ Dynamic color scales for Y-BOCS severity
 Interactive filters for comorbidities and family history 
 _________________________________________________________________________________________________________________________________________________________________________________________
 
-**💡 Problem 2 – OCD Comorbidities by Compulsion Patterns**
+## Problem 2 - OCD Comorbidities by Compulsion Patterns
 
 Are Certain Compulsions More Tied to Depression or Anxiety?
 
@@ -88,7 +96,7 @@ Interactive filters to slice by demographics and comorbid indicators
 
 ________________________________________________________________________________________________________________________________________________________________________________________
 
-**💡 Problem 3 – Obsession Loops: Do Certain Obsessions Always Lead to Certain Compulsions?**
+## Problem 3 - Obsession Loops: Do Certain Obsessions Always Lead to Certain Compulsions?
 
 Can we identify patterns where specific obsessions are strongly linked to certain compulsions?
 
@@ -112,7 +120,7 @@ Compulsion Type
 
 ________________________________________________________________________________________________________________________________________________________________________________________
 
-**💡 Problem 4 – Time vs. Trauma: Does Duration Always Equal Severity?**
+## Problem 4 - Time vs. Trauma: Does Duration Always Equal Severity?
 Do patients with longer OCD symptoms always have higher severity, or do some suffer heavily in a short time?
 
 🧠 Project Overview
@@ -137,7 +145,7 @@ Y-BOCS Subscores
 
 ________________________________________________________________________________________________________________________________________________________________________________________
 
-**💡 Problem 5 – Who Are the Silent Sufferers?**
+## Problem 5 - Who Are the Silent Sufferers?
 Can we identify patients with low Y-BOCS scores but hidden psychological strain?
 
 🧠 Project Overview
