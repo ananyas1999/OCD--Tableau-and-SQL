@@ -48,16 +48,8 @@ FROM ocd_severity_view
 GROUP BY `Family History of OCD`
 ORDER BY avg_ybocs DESC;
 
-SELECT 
-  `Patient ID`,
-  `Education Level`,
-  `Marital Status`,
-  `Family History of OCD`,
-  `Previous Diagnoses`,
-  (`Y-BOCS Score (Obsessions)` + `Y-BOCS Score (Compulsions)`) AS YBOCS_Total
-FROM dataset
-WHERE `Y-BOCS Score (Obsessions)` IS NOT NULL 
-  AND `Y-BOCS Score (Compulsions)` IS NOT NULL;
+-- Patient-level severity rows are available from ocd_severity_view above.
+SELECT * FROM ocd_severity_view;
 
 -- Problem 2: comorbidities by compulsion pattern
 SELECT 
