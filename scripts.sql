@@ -25,6 +25,12 @@ SELECT
     `Marital Status`,
     `Family History of OCD`,
     `Previous Diagnoses`,
+    `Obsession Type`,
+    `Compulsion Type`,
+    `Duration of Symptoms (months)` AS Duration,
+    `Depression Diagnosis`,
+    `Anxiety Diagnosis`,
+    `Medications`,
     `Y-BOCS Score (Obsessions)` + `Y-BOCS Score (Compulsions)` AS YBOCS_Total
 FROM dataset
 WHERE `Y-BOCS Score (Obsessions)` IS NOT NULL 
