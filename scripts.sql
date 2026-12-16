@@ -77,16 +77,13 @@ ORDER BY pair_count DESC;
 
 
 -- Problem 4: symptom duration vs. severity
-SELECT 
+SELECT
   `Patient ID`,
-  `Duration of Symptoms (months)` AS Duration,
-  (`Y-BOCS Score (Obsessions)` + `Y-BOCS Score (Compulsions)`) AS YBOCS_Total,
+  Duration,
+  YBOCS_Total,
   `Depression Diagnosis`
-FROM dataset
-WHERE 
-  `Duration of Symptoms (months)` IS NOT NULL 
-  AND `Y-BOCS Score (Obsessions)` IS NOT NULL 
-  AND `Y-BOCS Score (Compulsions)` IS NOT NULL;
+FROM ocd_severity_view
+WHERE Duration IS NOT NULL;
 
 -- Problem 5: silent sufferers
 -- Low total severity (YBOCS_Total < 30, as defined in README.md) but a
@@ -95,13 +92,11 @@ SELECT
   `Patient ID`,
   `Obsession Type`,
   `Compulsion Type`,
-  (`Y-BOCS Score (Obsessions)` + `Y-BOCS Score (Compulsions)`) AS YBOCS_Total,
+  YBOCS_Total,
   `Depression Diagnosis`,
   `Anxiety Diagnosis`,
   `Medications`
-FROM dataset
-WHERE `Y-BOCS Score (Obsessions)` IS NOT NULL
-  AND `Y-BOCS Score (Compulsions)` IS NOT NULL
-  AND (`Y-BOCS Score (Obsessions)` + `Y-BOCS Score (Compulsions)`) < 30
+FROM ocd_severity_view
+WHERE YBOCS_Total < 30
   AND (`Depression Diagnosis` = 'Yes' OR `Anxiety Diagnosis` = 'Yes')
 ORDER BY YBOCS_Total;
